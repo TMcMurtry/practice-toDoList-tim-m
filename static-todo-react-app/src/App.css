@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E9D3D0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+
+}
+
+li:hover {
+  background-color: #EC91D8;
+}
+
+li {
+  transition: all 1.5s ease;
+  
+}
